@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+env/
+
+# Node
+node_modules/
+.next/
+out/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Application specific
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/*.pdf
+frontend/public/*.pdf
+
+# Environment variables
+.env
+.env.local

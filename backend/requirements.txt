@@ -1,0 +1,36 @@
+# ============================================================================
+# Docpull Backend Dependencies
+# ============================================================================
+#
+# This file specifies all Python dependencies for the multimodal RAG backend.
+# Version pins ensure reproducible builds across environments.
+#
+# To install: pip install -r requirements.txt
+# To update: pip install --upgrade [package] and update version here
+#
+
+# ---- Web Framework ----
+fastapi==0.115.6  # Modern web framework with automatic API docs
+uvicorn[standard]==0.34.0  # ASGI server with auto-reload support
+python-multipart==0.0.19  # Required for file upload handling
+
+# ---- RAG Framework ----
+llama-index==0.12.10  # Core RAG framework with vector stores and retrievers
+llama-index-llms-llama-cpp==0.4.4  # llama-cpp integration for local LLM inference
+
+# ---- Document Processing ----
+docling==2.16.0  # PDF extraction (text, tables, images) with advanced layout analysis
+filetype==1.2.0  # File type detection for validation
+
+# ---- Machine Learning Models ----
+sentence-transformers==3.3.1  # BGE embeddings for text (used via LlamaIndex)
+transformers==4.47.1  # HuggingFace models (CLIP for images)
+torch==2.5.1  # PyTorch backend for all models
+onnxruntime==1.20.1  # Optimized inference for some models
+
+# ---- Additional Dependencies ----
+# These are typically installed automatically by the above packages,
+# but listing them explicitly for clarity and version control:
+# - numpy: Array operations for embeddings
+# - Pillow: Image processing for crops
+# - pydantic: Data validation (used by FastAPI)
