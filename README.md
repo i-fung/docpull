@@ -4,7 +4,7 @@ A production-ready RAG (Retrieval Augmented Generation) system with multimodal s
 
 ## Features
 
-### 🎯 Core Capabilities
+### Core Capabilities
 - **Multimodal Extraction**: Extracts text, tables, and figures from PDFs using Docling
 - **Dual Indexing**: Separate BGE (text) and CLIP (image) embeddings for optimal retrieval
 - **Threshold Filtering**: User-adjustable similarity threshold to control result relevance
@@ -12,13 +12,13 @@ A production-ready RAG (Retrieval Augmented Generation) system with multimodal s
 - **Smart Deduplication**: Shows each source page only once
 - **Auto-Scroll PDF Viewer**: Automatically jumps to relevant pages
 
-### 🖼️ Visual Features
+### Visual Features
 - Individual figure cropping and storage
 - Inline image display in chat responses
 - Native PDF viewer with page navigation
 - Visual progress feedback during processing
 
-### 🎨 User Experience
+### User Experience
 - Side-by-side layout (PDF viewer + chat)
 - Granular progress updates
 - Clear "no results" messaging
